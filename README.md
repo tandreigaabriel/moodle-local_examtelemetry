@@ -8,10 +8,10 @@ scheduled incident classifier.
 ## Current release
 
 - Component: `local_examtelemetry`
-- Plugin version: `2026112201`
-- Release: `1.0.1`
-- Moodle: 4.5 and 5.0
-- PHP: 8.1+
+- Plugin version: `2026121800`
+- Release: `1.0.3`
+- Moodle: 4.5–5.3
+- PHP: 8.2+ (8.3+ for Moodle 5.2 and 5.3)
 - Licence: GNU GPL v3 or later (code); a site licence key is required to use the plugin — see below
 
 ## Commercial licence
