@@ -1,5 +1,10 @@
 # Changes
 
+## 1.0.3 (2026-12-18)
+
+- Declare support for Moodle 4.5–5.3 and test Moodle 4.5, 5.2 and 5.3 in CI.
+- Add non-JavaScript Behat coverage for the licence notice and report permissions.
+
 ## 1.0.2 (2026-11-25)
 
 - Retain and document the authenticated beacon collector endpoint.
